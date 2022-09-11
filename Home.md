@@ -1,6 +1,6 @@
 Welcome to the OSS-lect wiki!
 
-```shell
+```bash
 PC@DESKTOP-482NOAB MINGW64 /c/OSS/git/11w/base (main)
 $ git rebase -i head~4
 error: invalid line 1: resolve conflict in main.py
