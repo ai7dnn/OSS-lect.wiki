@@ -16,5 +16,11 @@ $ mv f1 f2
 
 $ clear
 $ cat fname
+
 $ touch fname
+
+$ echo hello
+$ echo 'Hello, Python!'
+$ echo 'Hello, Python!' > fname # 전체 수정
+$ echo 'Hello, Python!' >> fname # 추가
 ```
