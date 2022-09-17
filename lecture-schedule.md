@@ -26,7 +26,7 @@
 - git bash에서의 기본 편집기 설정
   ```bash
      $ git config --global core.editor notepad
-     $ git config --global core.editor “code —wait”
+     $ git config --global core.editor 'code --wait'
   ```
 ## W03
 -
