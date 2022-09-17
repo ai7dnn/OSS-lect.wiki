@@ -30,7 +30,8 @@
   ```
 ## W03
 -
--
+- 3교시
+  - PAT 생성, 자신 깃허브 클론과 push, 자기성찰  
 - 가장 처음 push 명령, 암호 지정
   ```bash
      $ git push -u https://{token}@github.com/{username}/{repo_name}.git
