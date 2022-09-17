@@ -36,6 +36,10 @@
      $ git push -u https://{token}@github.com/{username}/{repo_name}.git
      $ git push -u https://ghp_GeU8yVKNmKdIpZ787LHDb6HARqF8h@github.com/lee7py/Python-Programming.git
   ```
+- 현재 브랜치 이름을 main 수정
+  ```bash
+     $ git branch -M main
+  ```
 
 
 
