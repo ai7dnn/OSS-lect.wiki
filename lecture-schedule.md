@@ -31,7 +31,13 @@
 ## W03
 -
 -
--
+- 가장 처음 push 명령, 암호 지정
+  ```bash
+     $ git push -u https://{token}@github.com/{username}/{repo_name}.git
+     $ git push -u https://ghp_GeU8yVKNmKdIpZ787LHDb6HARqF8h@github.com/lee7py/Python-Programming.git
+  ```
+
+
 
 ## W04
 -
