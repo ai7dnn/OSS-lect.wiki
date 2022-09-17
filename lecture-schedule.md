@@ -14,9 +14,9 @@
   - show: 해당 커밋(없으면 HEAD), 하나의 파일 변화 등의 자세한 정보 표시
 - 저장소 생성과 add, commit 등에서 오류가 발생하는 있는 설정
   ```bash
-     $ git config --global core.autocrlf true
      $ git config --global user.name hskang
      $ git config --global user.email hskang@dongyang.ac.kr
+     $ git config --global core.autocrlf true
   ```
 - 저장소의 기본 브랜치 이름을 main으로 지정하고 윈도 newline의 경고가 발생하지 않도록 하는 설정
   ```bash
