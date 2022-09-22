@@ -65,9 +65,9 @@
 -
 -
 
-## W06
--
--
+## W06 branch
+- 팀 깃허브의 한 저장소를 clone해서 user/ai7dnn(자신ID) 으로 브랜치를 만들어 파일을 ai7dnn.py 파일을 생성해 다시 깃허브에 올리기
+  - $ git push origin user/ai7dnn 
 -
 
 ## W07
