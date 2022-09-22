@@ -31,13 +31,17 @@
      $ git config --global core.editor 'code --wait'
   ```
 ## W03
--
-- 3교시
-  - PAT 생성, 자신 깃허브 클론과 push, 자기성찰  
-- 가장 처음 push 명령 시 발생하는 대화상자 
-  ```
-   ![image](https://user-images.githubusercontent.com/70050528/191659534-852629cf-b363-4b64-968f-42ac88f27955.png)
-  ```
+- WD와 SA 삭제 git rm
+- WD와 SA 이전으로 restore
+- 깃 커밋 해시(commit hash)와 헤드(head)
+  - 헤드 이전을 표시하는 ~ ^
+- 커밋 이력 정보 log & show
+  - log –p --patch –2 --stat
+- 깃허브 계정의 PAT(Personal Access Token) 생성
+- 깃과 깃허브 연동 기초(깃허브 저장소 생성, clone, 깃허브 저장소 파일 생성, pull, 지역 저장소 파일 수정, push)
+- 자기성찰  
+- 가장 처음 push 명령 시 발생하는 대화상자  
+  - ![image](https://user-images.githubusercontent.com/70050528/191659534-852629cf-b363-4b64-968f-42ac88f27955.png)
 
 - 가장 처음 push 명령 시 암호 지정 방법
   ```bash
