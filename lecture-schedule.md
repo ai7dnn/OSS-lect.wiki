@@ -9,6 +9,14 @@
 - [수요일 오후반(B)](https://docs.google.com/spreadsheets/d/1XRHJLVHNvmBizi7b9qTrTE_BI2of6pDotHv_g_3GVv0/edit?usp=sharing)
 - [월요일 오후반(C)](https://docs.google.com/spreadsheets/d/1dVVLzMvsYvR8A1adzyzoyq8N9XTqmu-KQ3TCkBtKrbE/edit?usp=sharing)
 
+#### 수업 설문 
+- 인공지능소프트웨어과 주관 반 수강생(수요일 오전(A), 오후(B))
+  - [교과목 학습효과 분석](https://forms.office.com/r/sBYCa47wf0)  
+  - [플립러닝 학습효과 분석](https://forms.office.com/r/dZ0Hz3EaEt)
+
+- 빅데이터경영과 주관 반 수강생(월요일 오후(C))
+  - [교과목 학습효과 분석](https://forms.office.com/r/sBYCa47wf0)  
+
 ## W02
 - 버전관리와 깃 개요
 - 깃 설정과 기본 명령어
