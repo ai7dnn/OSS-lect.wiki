@@ -39,3 +39,4 @@ export PS1="${__PS1_BEFORE}${__PS1_USER}${__PS1_LOCATION}${__PS1_GIT_BRANCH}${__
 ### 참고
 - [How to Pimp Up the Git Bash Prompt on Windows](https://medium.com/@damianczapiewski/how-to-pimp-up-the-git-bash-prompt-on-windows-without-any-external-stuff-c69eb9ef0125)
 - [Showing Status in the Git Bash Prompt](https://blog.sasworkshops.com/showing-status-in-the-git-bash-prompt/)
+- [bash:tip_colors_and_formatting](https://misc.flogisoft.com/bash/tip_colors_and_formatting)
