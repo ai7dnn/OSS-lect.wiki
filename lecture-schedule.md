@@ -1,8 +1,13 @@
 ## W01
 - 강의계획과 평가방법 소개
 - 수업 전 설문 조사
-- 공유 문서 초기화
 - Basic command on Linux 
+- 공유 문서 초기화
+
+#### 수업 공유를 위한 시트
+- [수요일 오전반(A)](https://docs.google.com/spreadsheets/d/1Ev2qldkWk9Ck9mifSDjd6PUdBsmqQ09GwcRYNBimAiU/edit?usp=sharing)
+- [수요일 오후반(B)](https://docs.google.com/spreadsheets/d/1XRHJLVHNvmBizi7b9qTrTE_BI2of6pDotHv_g_3GVv0/edit?usp=sharing)
+- [월요일 오후반(C)](https://docs.google.com/spreadsheets/d/1dVVLzMvsYvR8A1adzyzoyq8N9XTqmu-KQ3TCkBtKrbE/edit?usp=sharing)
 
 ## W02
 - 버전관리와 깃 개요
