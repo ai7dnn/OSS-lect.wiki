@@ -1,3 +1,16 @@
+### A반
+
+팀 | github
+-- | --
+1조 | https://github.com/opsos1
+2조 | https://github.com/weeareteam
+3조 | https://github.com/OSS3TEAM
+4조 | https://github.com/MSYJ1234
+5조 | https://github.com/KANGSINCHAE
+6조 | https://github.com/robotos1
+7조 | https://github.com/perneean
+
+
 ### B반
 
 팀 | github
