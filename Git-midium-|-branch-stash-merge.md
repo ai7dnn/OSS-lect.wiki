@@ -1,10 +1,46 @@
 <hr>
-# 브랜치
+
+## 브랜치
 
 <hr>
-# stash
+
+# stash 
 ## stash 개요와 필요성
 작업하던 중에 디버그 수정과 같은 다급한 다른 요청이 들어와서 잠시 브랜치를 변경해야 할 일이 생겼다고 하자. 바로 전에 커밋을 했다면 문제가 없지만 그렇지 않다면 브랜치 이동이 쉽지 않다. 이런 경우, 현재 브랜치에서 작업 내용을 임시로 저장할 수 있는 stash 기능이 요긴하다. Stash 명령으로 워킹 디렉토리와 스테이지 영역을 스택(stack) 구조에 임시로 저장할 수 있다. Modified이면서 Tracked 상태인 파일과 Staging Area에 있는 파일들을 보관할 수 있다. 옵션 -u로 untracked 파일도 저장 가능하다. 
+
+stash는 다음 경우에 할 수 없다.
+- 커밋한 내용이 없는 경우
+- 작업 공간이 깨끗한(clean) 경우
+
+```bash
+파이썬@DESKTOP-8TN3J1L MINGW64 /c/OSS/git/stsh
+$ git init gstash
+Initialized empty Git repository in C:/OSS/git/stsh/gstash/.git/
+
+파이썬@DESKTOP-8TN3J1L MINGW64 /c/OSS/git/stsh
+$ cd gstash
+
+파이썬@DESKTOP-8TN3J1L MINGW64 /c/OSS/git/stsh/gstash (main)
+$ echo p > main.md
+
+파이썬@DESKTOP-8TN3J1L MINGW64 /c/OSS/git/stsh/gstash (main)
+$ git add main.md
+warning: in the working copy of 'main.md', LF will be replaced by CRLF the next time Git touches it
+
+파이썬@DESKTOP-8TN3J1L MINGW64 /c/OSS/git/stsh/gstash (main)
+$ git commit -m 'M1'
+[main (root-commit) 2014bc9] M1
+ 1 file changed, 1 insertion(+)
+ create mode 100644 main.md
+
+파이썬@DESKTOP-8TN3J1L MINGW64 /c/OSS/git/stsh/gstash (main)
+$ git stash
+No local changes to save
+```
+
+<hr>
+
+<hr>
 
 예제 프로젝트를 하나 살펴보자. 파일을 두 개 수정하고 그 중 하나는 Staging Area에 추가한다. 그리고 git status 명령을 실행하면 아래와 같은 결과를 볼 수 있다.
 
