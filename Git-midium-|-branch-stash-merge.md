@@ -12,6 +12,8 @@ stash는 다음 경우에 할 수 없다.
 - 커밋한 내용이 없는 경우
 - 작업 공간이 깨끗한(clean) 경우
 
+저장소 gstash를 만들어 파일 main.md 생성 커밋을 하자.
+
 ```bash
 파이썬@DESKTOP-8TN3J1L MINGW64 /c/OSS/git/stsh
 $ git init gstash
@@ -32,11 +34,74 @@ $ git commit -m 'M1'
 [main (root-commit) 2014bc9] M1
  1 file changed, 1 insertion(+)
  create mode 100644 main.md
+```
+
+커밋 이후 작업 공간이 깨끗한 상태에서는 stash를 할 수 없다.  
+
+```
+파이썬@DESKTOP-8TN3J1L MINGW64 /c/OSS/git/stsh/gstash (main)
+$ git status -s
 
 파이썬@DESKTOP-8TN3J1L MINGW64 /c/OSS/git/stsh/gstash (main)
 $ git stash
 No local changes to save
 ```
+
+이제 파일 main.md를 수정한 후 stash로 임시 스택에 저장하자. 
+
+```
+파이썬@DESKTOP-8TN3J1L MINGW64 /c/OSS/git/stsh/gstash (main)
+$ git status -s
+
+파이썬@DESKTOP-8TN3J1L MINGW64 /c/OSS/git/stsh/gstash (main)
+$ echo q >> main.md
+
+파이썬@DESKTOP-8TN3J1L MINGW64 /c/OSS/git/stsh/gstash (main)
+$ git status -s
+ M main.md
+
+파이썬@DESKTOP-8TN3J1L MINGW64 /c/OSS/git/stsh/gstash (main)
+$ git stash
+Saved working directory and index state WIP on main: 2014bc9 M1
+
+파이썬@DESKTOP-8TN3J1L MINGW64 /c/OSS/git/stsh/gstash (main)
+$ git status
+On branch main
+nothing to commit, working tree clean
+```
+
+임시 스택에 저장 전의 상태는 [ M]이며 다음과 같다. 
+
+작업 공간 | 스테이지 영역 | 깃 저장소
+--|--|--
+p<br>q | p | p
+
+저장 후는 다시 작업 공간과 스테이지 영역이 같은 깨끗한 다음 상태임을 알 수 있다. 
+작업 공간 | 스테이지 영역 | 깃 저장소
+--|--|--
+p | p | p
+
+스택 구조의 임시로 저장된 stash 목록은 stash list로, 제세한 정보는 stash show로 확인할 수 있다.  
+```
+파이썬@DESKTOP-8TN3J1L MINGW64 /c/OSS/git/stsh/gstash (main)
+$ git stash list
+stash@{0}: WIP on main: 2014bc9 M1
+
+파이썬@DESKTOP-8TN3J1L MINGW64 /c/OSS/git/stsh/gstash (main)
+$ git stash show
+ main.md | 1 +
+ 1 file changed, 1 insertion(+)
+```
+
+현재 stash로 임시 저장된 작업 영역과 스테이지 영역 내용은 다음과 같다.
+
+작업 공간 | 스테이지 영역 
+--|--
+pq | p 
+
+
+
+
 
 <hr>
 
