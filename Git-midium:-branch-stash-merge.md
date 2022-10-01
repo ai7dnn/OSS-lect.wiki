@@ -1,0 +1,35 @@
+<hr>
+# 브랜치
+
+<hr>
+# stash
+## stash 개요와 필요성
+작업하던 중에 디버그 수정과 같은 다급한 다른 요청이 들어와서 잠시 브랜치를 변경해야 할 일이 생겼다고 하자. 바로 전에 커밋을 했다면 문제가 없지만 그렇지 않다면 브랜치 이동이 쉽지 않다. 이런 경우, 현재 브랜치에서 작업 내용을 임시로 저장할 수 있는 stash 기능이 요긴하다. Stash 명령으로 워킹 디렉토리와 스테이지 영역을 스택(stack) 구조에 임시로 저장할 수 있다. Modified이면서 Tracked 상태인 파일과 Staging Area에 있는 파일들을 보관할 수 있다. 옵션 -u로 untracked 파일도 저장 가능하다. 
+
+예제 프로젝트를 하나 살펴보자. 파일을 두 개 수정하고 그 중 하나는 Staging Area에 추가한다. 그리고 git status 명령을 실행하면 아래와 같은 결과를 볼 수 있다.
+
+$ git status
+Changes to be committed:
+  (use "git reset HEAD <file>..." to unstage)
+
+  modified:   index.html
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git checkout -- <file>..." to discard changes in working directory)
+
+  modified:   lib/simplegit.rb
+
+이제 브랜치를 변경해 보자. 아직 작업 중인 파일은 커밋할 게 아니라서 모두 Stash 한다. git stash 나 git stash save 를 실행하면 스택에 새로운 Stash가 만들어진다.
+
+$ git stash
+Saved working directory and index state \
+  "WIP on master: 049d078 added the index file"
+HEAD is now at 049d078 added the index file
+(To restore them type "git stash apply")
+대신 워킹 디렉토리는 깨끗해졌다.
+
+$ git status
+# On branch master
+nothing to commit, working directory clean
+이제 아무 브랜치나 골라서 쉽게 바꿀 수 있다. 수정하던 것을 스택에 저장했다. 아래와 같이 git stash list 를 사용하여 저장한 Stash를 확인한다.
