@@ -48,6 +48,7 @@
 - 자신의 포트폴리오 구성
 - OSS 교과목 수업 내용 정리 
 ```
+- 마크다운(markdown) 태그와 사용 방법
 - Github에 교재의 일부 정리 구축
 - Github에 최소한 다음의 내용을 설명하는 자료 구축
    - add, commit, log, show
