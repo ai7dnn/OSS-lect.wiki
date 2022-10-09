@@ -103,7 +103,7 @@
 ## W06 branch
 - 팀 깃허브의 한 저장소를 clone해서 user/ai7dnn(자신ID) 으로 브랜치를 만들어 파일을 ai7dnn.py 파일을 생성해 다시 깃허브에 올리기
   - $ git push origin user/ai7dnn 
--
+- [2022-2 [6주차] 오픈소스소프트웨어 플립러닝 자기주도학습 현황](https://forms.office.com/r/h52cGJdj1E)
 
 ## W07
 -
