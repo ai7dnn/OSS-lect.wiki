@@ -1,15 +1,21 @@
 # 팀 과제: 팀별 github 저장소 구축
 ```
 - 내용과 함께 깃허브의 다양한 기능 사용 평가: 이슈, 마일스톤, 레이블, PR, 위키, 프로젝트 등 
-- 도서 형식(md 파일), ppt 형식 요약 자료, pdf 형식 
-- 팀원의 활동이 축적 
+- 가급적이면 md 파일 형식으로
+  - 사정이 있다면 pdf 형식 
+- 이슈, PR, 프로젝트 등, 팀원의 활동이 축적되도록
+- 최종 발표일: A, B반 2022-11-23(수), C반 2022-11-28(월),
 ```
-- Github에 교재의 일부 정리 구축
-- Github에 ‘오픈소스소프트웨어 보고서’ 구축
-   - OSS 개요
-   - OSS 역사
-   - 대표적 OSS 소개
-   - OSS 저작권
+- Github에 교재 다음 내용을 정리 구축
+  - 5장 서버, 6장 브랜치, 8장 병합과 충돌, 9장 복귀
+  - 교재 내용 또는 팀에서 제작한 명령어와 결과
+- Github에 ‘오픈소스소프트웨어 개요와 이해’ 구축
+  - OSS 개요
+  - OSS 역사
+  - 대표적 OSS 소개, 다음은 반드시 하고 추가
+    - linux, vscode, react
+    - tensorflow, pytorch
+  - OSS 저작권
 
 ## 평가 방법 
 
@@ -47,13 +53,16 @@
 - 자신의 다양한 활동이 축적 
 - 자신의 포트폴리오 구성
 - OSS 교과목 수업 내용 정리 
+- 최종 발표일: A, B반 2022-11-30(수), 2022-12-07(수), C반 2022-12-05(월), 2022-12-12(월)
 ```
 - 마크다운(markdown) 태그와 사용 방법 [2022 10/18(화)까지] [C반 2022 10/12(수)까지]
-- Github에 교재의 일부 정리 구축
-- Github에 최소한 다음의 내용을 설명하는 자료 구축
+- 다음 내용을 명령어 중심으로 정리 구축
    - add, commit, log, show
    - clone, push, pull, fetch/merge
-   - branch, checkout, switch, merge
+   - branch, checkout, switch
    - fast forward merge, 3-way merge, rebase
-   - conflict merge 
    - reset revert
+- 다음의 내용을 정리한 1-2페이지의 cheat sheet 제작
+   - git cheat sheet
+   - github cheat sheet
+
