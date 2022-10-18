@@ -116,16 +116,16 @@
 - [2022-2 [6주차] A, B반 오픈소스소프트웨어 플립러닝 자기주도학습 현황](https://forms.office.com/r/h52cGJdj1E)
 - [깃 단축명령어 alias 설정](https://git-scm.com/book/ko/v2/Git%EC%9D%98-%EA%B8%B0%EC%B4%88-Git-Alias)
 
-## W07
--
--
--
-- 파일 차이 비교 diff
+## W07 파일 차이 비교 diff
+- 실습 시트 모듈 1, 2
+- 실습 시트 모듈 3, 4
+- checkout, detached head
+- 팀과제와 개인과제 최종 일정 확인 
+- 시험 샘플과 내용
 
-## W08
--
--
--
+## W08 중간고사
+- 배운 내용에서 출제
+- 깃허브 자료가 우선
 
 ## W09
 -
