@@ -138,7 +138,7 @@
 -
 
 ## W11
--
+- [merge와 rebase 유튜브 동영상](https://www.youtube.com/watch?v=TZ4IzxhjQp4)
 -
 -
 
