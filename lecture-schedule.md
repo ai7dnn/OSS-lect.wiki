@@ -143,9 +143,13 @@
 
 - 로그 수정 1: 새로운 커밋 ID로 수정
   - 최근 커밋 메시지를 설정된 편집기로 수정하는 방법
-     ``` $ git commit --amend ```
+     ```
+        $ git commit --amend
+     ```
   - 최근 커밋 메시지를 직접 입력해 수정
-     ``` git commit --amend -m "an updated commit message" ```
+     ```
+        $ git commit --amend -m "an updated commit message"
+     ```
   - 최근 커밋의 메시지 수정하지 않고 파일 추가 수정 커밋
      ``` 
         # Edit hello.py and main.py
@@ -157,14 +161,15 @@
      ```  
 
 - 작업공간이 깨끗한 이후 이전 여러 개의 커밋을 수정, 이전 커밋을 다시 작성한 경우 새 ID가 부여
-  - rebase의 --interactive를 사용하여 커밋 시퀀스를 새로운 기본 커밋에 결합, HEAD~3: 수정할 커밋의 직전 커밋
-    ''' $ git rebase -i HEAD~3 '''
+  - rebase의 --interactive를 사용하여 커밋 시퀀스를 새로운 기본 커밋에 결합, HEAD~3: 수정할 커밋의 직전 커밋  
+     ```
+        $ git rebase -i HEAD~3
+     ```
   - 명령어
     - p(ick): 해당 커밋을 수정하지 않고 그냥 사용
     - r(eword): 개별 커밋 메시지를 다시 작성   
     - s(quash): 계속된 이후 커밋을 이전 커밋에 결합(p-s 순서로)
     - d(rop): 커밋 자체를 삭제
-
 
 - [merge와 rebase 유튜브 동영상](https://www.youtube.com/watch?v=TZ4IzxhjQp4)
 - [Git Rebase --Interactive 옵션 알아보기](https://wormwlrm.github.io/2020/09/03/Git-rebase-with-interactive-option.html)
