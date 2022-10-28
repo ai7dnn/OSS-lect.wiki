@@ -2,7 +2,7 @@
 - stash 실습시트와 프리젠테이션을 함께 학습
 -
 - [[[Git] Stash 정리 🌝](https://interacting.tistory.com/174)
-- [[Git] git stash에 대하여..](https://godtaehee.tistory.com/m/29)
+- [[Git] git stash에 대하여...] (https://godtaehee.tistory.com/m/29)
 
 ## W10 FL 합병과 충돌 해결
 -
