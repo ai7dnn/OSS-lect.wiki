@@ -1,6 +1,6 @@
 ## W09 임시저장 stash
 - stash 실습시트와 프리젠테이션을 함께 학습
--
+- [[Pro git book] 7.3 Git 도구 - Stashing과 Cleaning](https://git-scm.com/book/ko/v2/Git-%EB%8F%84%EA%B5%AC-Stashing%EA%B3%BC-Cleaning)
 - [[Git] Stash 정리 🌝](https://interacting.tistory.com/174)
 - [[Git] git stash에 대하여...](https://godtaehee.tistory.com/m/29)
 
