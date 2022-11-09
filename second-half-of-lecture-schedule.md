@@ -5,9 +5,8 @@
 - [[Git] git stash에 대하여...](https://godtaehee.tistory.com/m/29)
 
 ## W10 FL 합병과 충돌 해결
+- 8장 1-2절 발표[A반 강성관(5조), B반 장태현(5조)], 3-4절 발표[A반 김진성(6조), B반 유재승(6조)]
 - [플립러닝 10주 설문](https://forms.office.com/r/YBW4hRinfQ)
--
--
 
 ## W11 FL 재배치와 로그 수정
 - 재배치
