@@ -50,20 +50,20 @@
 - [merge와 rebase 유튜브 동영상](https://www.youtube.com/watch?v=TZ4IzxhjQp4)
 - [Git Rebase --Interactive 옵션 알아보기](https://wormwlrm.github.io/2020/09/03/Git-rebase-with-interactive-option.html)
 
-
 - [플립러닝 11주 설문](https://forms.office.com/r/UXbBqtfBUk)
 
 ## W12
--
+- 깃허브 구축 경진대회 실시
 -
 -
 
 
 ## W13
--
--
--
+- 되돌리기 reset과 취소 revert 리뷰 강의
+- In-class 과제 수행과 결과 업로드
+- 역량교과목을 위한 학생 팀별 과제계획서와 과제결과보고서 검토/재요청
 - [플립러닝 13주 설문](https://forms.office.com/r/jFVYvFM6Vr)
+- 출석과 성적 산출 공지 
 
 ## W14
 -
