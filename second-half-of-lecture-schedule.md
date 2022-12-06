@@ -74,6 +74,9 @@
 
 - 기말 시험 범위
    - 1 - 7주까지 학습한 내용 중에 기본적인 내용, git diff
+      - 
+![image](https://user-images.githubusercontent.com/70050528/205918379-3d385a41-9c01-4c13-a4a9-7fef2367a15c.png)
+
    - 9 - 14주까지 학습한 내용
 
 - git reset, revert 복습을 위한 실습(기말시험과 유사한 실습)
