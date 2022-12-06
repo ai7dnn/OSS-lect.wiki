@@ -70,13 +70,15 @@
 - 구글 공유시트에서 한학기 수업 후 여러 설문 요청(한 학기 동안 설문이 많아 미안합니다. 연구와 향후 수업의 질을 향상시키고자 하는 설문이오니 부탁합니다.)
    - [수요일 오전반(A) [14주 마지막 수업] 22.12.07](https://docs.google.com/spreadsheets/d/1Ev2qldkWk9Ck9mifSDjd6PUdBsmqQ09GwcRYNBimAiU/edit?usp=sharing)
    - [수요일 오후반(B) [14주 마지막 수업] 22.12.07](https://docs.google.com/spreadsheets/d/1XRHJLVHNvmBizi7b9qTrTE_BI2of6pDotHv_g_3GVv0/edit?usp=sharing)
-   - [월요일 오후반(C) [14주 마지막 수업] 22.12.12](https://docs.google.com/spreadsheets/d/1dVVLzMvsYvR8A1adzyzoyq8N9XTqmu-KQ3TCkBtKrbE/edit?usp=sharing)
+   - [월요일 오후반(C) 14주 12.12월 마지막 수업](https://docs.google.com/spreadsheets/d/1dVVLzMvsYvR8A1adzyzoyq8N9XTqmu-KQ3TCkBtKrbE/edit?usp=sharing)
 
 - 기말 시험 범위
    - 1 - 7주까지 학습한 내용 중에 기본적인 내용, git diff
    - 9 - 14주까지 학습한 내용
 
 - git reset, revert 복습을 위한 실습(기말시험과 유사한 실습)
+
+- 한학기 마무리 인사
 
 ## W15
 - 기말시험
